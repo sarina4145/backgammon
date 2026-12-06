@@ -1,0 +1,122 @@
+{
+  "9F6A9": {
+    "room_code": "9F6A9",
+    "host_token": "33b6c4fd8caaa1ea0f5bb370a4f64ba1a94e1351284f0f82abf81628de60c132",
+    "guest_token": null,
+    "status": "waiting",
+    "state": {
+      "board": [
+        {
+          "count": 2,
+          "color": 1
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 5,
+          "color": -1
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 3,
+          "color": -1
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 5,
+          "color": 1
+        },
+        {
+          "count": 5,
+          "color": -1
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 3,
+          "color": 1
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 5,
+          "color": 1
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 0,
+          "color": null
+        },
+        {
+          "count": 2,
+          "color": -1
+        }
+      ],
+      "bar": {
+        "1": 0,
+        "-1": 0
+      },
+      "off": {
+        "1": 0,
+        "-1": 0
+      },
+      "turn": 1,
+      "dice": [],
+      "movesRemaining": [],
+      "winner": null
+    },
+    "created_at": "2026-12-05T16:57:45.212Z",
+    "updated_at": "2026-12-05T16:57:45.212Z"
+  }
+}

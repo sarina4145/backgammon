@@ -1,0 +1,6 @@
+{
+  "name": "تخته نرد اصیل ایرانی",
+  "description": "بازی تخته نرد سه‌بعدی با طراحی سنتی، خاتم‌کاری و چوب گردوی ایرانی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
